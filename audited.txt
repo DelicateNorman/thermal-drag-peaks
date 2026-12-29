@@ -1,0 +1,5 @@
+series length 400 ratio 8.55866711775250051272784597871 correction 8.40120064480154379495548381486
+series length 600 ratio 8.55866711775250051272784597871 correction 8.40120064480154379495548381486
+five two-line values checked by integration
+seven three-line values checked by integration
+160 derivative entries checked within 1e-42

@@ -1,0 +1,17 @@
+seven three-line comparisons verified
+slope inequalities verified
+u [0.3996928940184576 +/- 2.93e-17]
+v [3.420838429235108 +/- 9.07e-17]
+ratio [8.558667117752501 +/- 4.88e-16]
+correction [8.401200644801544 +/- 2.06e-16]
+weight [0.4211101671028826 +/- 1.53e-17]
+sample [0.49282339472311 +/- 3.51e-15]
+sample [0.62799670292294 +/- 4.97e-15]
+sample [0.43930717278984 +/- 1.86e-15]
+sample [0.46698446573983 +/- 3.35e-15]
+sample [0.44230633261252 +/- 1.46e-15]
+rejected {'x': 2} two peaks
+rejected {'r': 4} two peaks
+rejected {'w': 0} two peaks
+rejected {'w': 50} two peaks
+rejected shifted bracket tangency signs

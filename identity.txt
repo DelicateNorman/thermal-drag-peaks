@@ -1,0 +1,2 @@
+four derivative rows and log cancellations checked
+large-z geometric moments checked

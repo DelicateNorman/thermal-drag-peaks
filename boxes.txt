@@ -1,0 +1,3 @@
+verified cells [('edge', 16), ('high', 93848), ('low', 52752), ('mid', 177), ('side', 202), ('top', 17), ('warm', 50155)] total 197167
+rejected low 0.1
+rejected high 8
